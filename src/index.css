@@ -1,0 +1,276 @@
+*, html {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Alata", sans-serif;
+}
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  align-items: center;
+  background: black;
+}
+header nav {
+  display: flex;
+  gap: 25px;
+}
+header nav a {
+  text-decoration: none;
+  color: white;
+  font-family: "Alata", sans-serif;
+}
+
+.card {
+  background: black;
+  height: 80vh;
+  color: white;
+  padding-top: 70px;
+}
+.card h1 {
+  padding: 20px;
+  border: 2px solid white;
+  font-size: 80px;
+  width: 630px;
+  font-weight: 100;
+  margin-left: 50px;
+  font-family: "Josefin Sans", sans-serif;
+}
+
+
+.interactiveVr {
+  display: flex;
+  padding: 40px;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+.vr-img {
+  width: 650px;
+}
+.interactiveVr h1 {
+  font-size: 60px;
+  font-weight: 200;
+  padding-bottom: 10px;
+  font-family: "Josefin Sans", sans-serif;
+  text-transform: uppercase;
+}
+.interactiveVr p {
+  opacity: 0.5;
+}
+
+
+
+.creations {
+  padding: 30px;
+}
+.div1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 50px;
+}
+.div1 h1 {
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: 100;
+  font-size: 40px;
+  text-transform: uppercase;
+}
+.div1 button {
+  border: none;
+  border: 1px solid black;
+  background: transparent;
+  text-transform: uppercase;
+  letter-spacing: 7px;
+  padding: 10px 30px;
+  font-family: "Alata", sans-serif;
+  transition: all ease 0.3s;
+  cursor: pointer;
+}
+.div1 button:hover {
+  background: black;
+  color: white;
+}
+
+
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  padding-bottom: 100px;
+}
+
+.cards div {
+  cursor: pointer;
+  transition: all ease 0.3s;
+}
+
+.cards div:hover {
+  opacity: 0.7;
+}
+
+.in-card1 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/earth.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card1 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card2 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/arcade.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card2 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card3 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/football.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card3 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card4 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/car.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card4 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card5 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/vr.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card5 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card6 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/pocket.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card6 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card7 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/robot.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card7 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+.in-card8 {
+  background-image: url('https://loopstudios-uk.netlify.app/img/fisheye.png');
+  background-size: cover;
+  background-position: center;
+  width: 240px;
+  height: 380px;
+}
+.in-card8 h2 {
+  color: white;
+  font-family: "Josefin Sans", sans-serif;
+  font-weight: lighter;
+  font-size: 36px;
+  padding-top: 240px;
+  padding-left: 20px;
+}
+
+footer {
+  background: black;
+  padding: 40px 70px;
+  color: white;
+}
+.div-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.div-footer div {
+  display: flex;
+  gap: 20px;
+}
+.div-footer div img {
+  width: 25px;
+}
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-bottom nav {
+  display: flex;
+  gap: 25px;
+}
+.footer-bottom nav a {
+  text-decoration: none;
+  color: white;
+}
